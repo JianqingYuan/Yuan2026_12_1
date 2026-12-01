@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "periapsis-profile"
+version = "0.1.1"
+description = "Profile likelihood intervals for per-radial-period orbital precession"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.10", "matplotlib>=3.6"]
+
+[project.scripts]
+periapsis-profile = "periapsis_profile.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

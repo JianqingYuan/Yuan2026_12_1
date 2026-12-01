@@ -1,0 +1,67 @@
+{
+  "id": "case53",
+  "units": "Numerical values use consistent mass, length and time units with c and the fixed reference G0 numerically one. The generating mass M_star is the fixed mass unit; rho and t are quoted in its corresponding length and time units. Azimuth in radians.",
+  "theory_of_generation": "ER",
+  "generation": {
+    "M": 1.0,
+    "q": 0.7,
+    "rho_peri": 6.5,
+    "rho_apo": 30.0
+  },
+  "generating_initial_conditions": {
+    "M": 1.0,
+    "q": 0.7,
+    "rho0": 30.0,
+    "drho_dt0": 0.0,
+    "phi0": 0.2,
+    "dphi_dt0": 0.004086606896199182
+  },
+  "observation_interval": [
+    0.0,
+    1000.0
+  ],
+  "number_of_epochs": 101,
+  "sigma_per_coordinate": 0.00023431410962331098,
+  "generation_integrator": {
+    "max_step": 1.0,
+    "relative_tolerance": 1e-11,
+    "absolute_tolerance": 1e-13,
+    "inner_stop_radius": null,
+    "outer_stop_radius": null,
+    "method": "DOP853"
+  },
+  "provenance": {
+    "dataset_id": "q07_p04_s04_r05",
+    "noise_seed": 926105,
+    "paper_indices": {
+      "k": 53,
+      "ell": 4,
+      "m": 5
+    },
+    "case_index_zero_based": 52,
+    "noise_generation": "numpy.default_rng(seed); 101 x deviates followed by 101 y deviates",
+    "published_data_file": "q07_p04_s04_r05/checkpoint.json",
+    "optimizer_seed": 9230405,
+    "source_file_sha256": "d6f767ff0d4f2980b82dc994ac05de478a3638ef54908b54df8ae92c53fc24eb"
+  },
+  "profile_centre_used_in_manuscript": {
+    "description": "Unconstrained RN centre of the original profile calculation, used as the common input to the RN and ER pericentre advances. theta order is given by names.",
+    "names": [
+      "M",
+      "q",
+      "rho0",
+      "drho_dt0",
+      "phi0",
+      "dphi_dt0"
+    ],
+    "theta": [
+      0.9999643005499951,
+      0.6991423177114043,
+      29.999936876412203,
+      -4.501123147988839e-08,
+      0.19999965795755778,
+      0.0040866085644657
+    ],
+    "source_file_sha256": "a1b990af779f813f3ae17bade521d1bb1846b831aad03ab53c856943b6bee67d"
+  }
+}

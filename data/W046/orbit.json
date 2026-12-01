@@ -1,0 +1,58 @@
+{
+  "id": "W046",
+  "units": "Numerical values use consistent mass, length and time units with c and the fixed reference G0 numerically one. The generating mass M_star is the fixed mass unit; rho and t are quoted in its corresponding length and time units. Azimuth in radians.",
+  "theory_of_generation": "ER",
+  "generation": {
+    "M": 1.0,
+    "q": 0.9,
+    "p": 1320.0,
+    "e": 0.8
+  },
+  "generating_initial_conditions": {
+    "M": 1.0,
+    "q": 0.9,
+    "rho0": 6600.0,
+    "drho_dt0": 0.0,
+    "phi0": 0.2,
+    "dphi_dt0": 8.348197223000228e-07
+  },
+  "observation_interval": [
+    0.0,
+    2284428.0045170863
+  ],
+  "number_of_epochs": 101,
+  "sigma_per_coordinate": 0.00023431410962331098,
+  "generation_integrator": {
+    "method": "DOP853",
+    "max_step": 681.7307891806579,
+    "relative_tolerance": 3e-14,
+    "absolute_tolerance": 3e-15
+  },
+  "provenance": {
+    "dataset_id": "W046",
+    "noise_seed": 926105,
+    "noise_generation": "numpy.default_rng(seed).standard_normal((101,2)); columns x,y",
+    "published_data_file": "W046.json",
+    "source_file_sha256": "5d69563480c80ef6a4edf634aaee1a7165ed757003f7fc9e8dac0dddaa3c153d"
+  },
+  "profile_centre_used_in_manuscript": {
+    "description": "Unconstrained RN centre of the original profile calculation, used as the common input to the RN and ER pericentre advances. theta order is given by names.",
+    "names": [
+      "M",
+      "q",
+      "rho0",
+      "drho_dt0",
+      "phi0",
+      "dphi_dt0"
+    ],
+    "theta": [
+      1.0000000009953691,
+      0.8999960937804634,
+      6599.999989889617,
+      3.547239455295448e-11,
+      0.20000001744828338,
+      8.348197254402444e-07
+    ],
+    "source_file_sha256": "c93e9d710347911d3cc3e4d3be1833774521fa7e329333abd59d2cf9267be9f1"
+  }
+}

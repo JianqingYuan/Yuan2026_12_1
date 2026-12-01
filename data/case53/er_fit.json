@@ -1,0 +1,152 @@
+{
+  "case_id": "q07_p04_s04_r05",
+  "source": {
+    "companion_repository": "https://github.com/JianqingYuan/Yuan2026_10_14",
+    "original_archive_commit": "55964c9a82394d44472c3e39c46ee89943c786bc",
+    "archived_case_row_zero_based": 4197,
+    "noise_seed": 926105,
+    "upstream_checkpoint_sha256": "d6f767ff0d4f2980b82dc994ac05de478a3638ef54908b54df8ae92c53fc24eb",
+    "b4_forward_version": "2026.11.07-general-spherical-v9.4-B4"
+  },
+  "model": {
+    "family": "ER",
+    "options": {
+      "base_frame": "einstein"
+    }
+  },
+  "parameter_names": [
+    "M",
+    "q",
+    "rho0",
+    "drho_dt0",
+    "phi0",
+    "dphi_dt0"
+  ],
+  "best": [
+    0.9999918560538198,
+    0.6999818823629858,
+    29.9999374124815,
+    -4.194891000362799e-08,
+    0.1999997497556972,
+    0.004086607051304327
+  ],
+  "bounds": {
+    "intervals": {
+      "M": [
+        0.9,
+        1.1
+      ],
+      "q": [
+        0.0,
+        1.0408329997330663
+      ],
+      "rho0": [
+        29.8,
+        30.2
+      ],
+      "drho_dt0": [
+        -0.003,
+        0.003
+      ],
+      "phi0": [
+        0.19,
+        0.21000000000000002
+      ],
+      "dphi_dt0": [
+        0.003677946206579264,
+        0.0044952675858191005
+      ]
+    },
+    "central_kinematics": [
+      29.999755254989267,
+      0.00010650476326987423,
+      0.19999209187211942,
+      0.0040919398266000395
+    ],
+    "half_widths": {
+      "rho0": 0.1999999999999993,
+      "drho_dt0": 0.003,
+      "phi0": 0.010000000000000009,
+      "dphi_dt0": 0.00040866068961991817
+    },
+    "kinematic_candidates": [
+      {
+        "theta_initial": [
+          29.999755254989267,
+          0.00010650476326987423,
+          0.19999209187211942,
+          0.0040919398266000395
+        ],
+        "standard_errors": [
+          0.0002343141096233099,
+          5.974630468852207e-05,
+          7.810534040418246e-06,
+          1.991576049351595e-06
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "polynomial_degree": 2
+      },
+      {
+        "theta_initial": [
+          29.99982931404385,
+          3.882545144321363e-05,
+          0.19998374025493054,
+          0.004099446191457506
+        ],
+        "standard_errors": [
+          0.0002283811438585438,
+          3.668790722392722e-05,
+          7.612748108257786e-06,
+          1.2229439773926944e-06
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "polynomial_degree": 2
+      },
+      {
+        "theta_initial": [
+          29.999811275393768,
+          4.3925011618922984e-05,
+          0.19996167192391479,
+          0.0041090116331740905
+        ],
+        "standard_errors": [
+          0.00022051861994758237,
+          2.6137868434068995e-05,
+          7.35066690664333e-06,
+          8.71275670712518e-07
+        ],
+        "selected_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "polynomial_degree": 2
+      }
+    ]
+  },
+  "sigma": 0.00023431410962331098,
+  "chi2": 197.54876645558141,
+  "integration": {
+    "max_step": 4.0,
+    "relative_tolerance": 1e-08,
+    "absolute_tolerance": 1e-10,
+    "inner_stop_radius": null,
+    "outer_stop_radius": null,
+    "method": "DOP853"
+  },
+  "positions_file": "positions.csv",
+  "dense_tracks_file": "dense_tracks.csv",
+  "position_columns": "t; measured x and y; ER predicted x and y; RN predicted x and y, all at the archived observation times. Predictions use the separate fits in each theory.",
+  "dense_tracks": "The ER and RN forward solutions at the respective archived best fits, sampled every 0.5 in t/M_star. Used only for the smooth lines in Figure 2."
+}
